@@ -141,6 +141,55 @@
       flex-shrink: 0;
     }
 
+    .install-info {
+      text-align: left;
+      background: #1e1e2e;
+      border: 1px solid #313244;
+      border-radius: 10px;
+      padding: 16px 20px;
+    }
+
+    .install-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #a6adc8;
+      margin-bottom: 12px;
+    }
+
+    .install-steps {
+      font-size: 13px;
+      color: #a6adc8;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    .install-steps strong {
+      color: #cdd6f4;
+    }
+
+    code {
+      display: inline-block;
+      margin-top: 4px;
+      background: #181825;
+      border: 1px solid #313244;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-family: 'JetBrains Mono', 'Fira Code', monospace;
+      font-size: 12px;
+      color: #00d4aa;
+      word-break: break-all;
+    }
+
+    .install-note {
+      font-size: 11px;
+      color: #45475a;
+      line-height: 1.5;
+    }
+
     .footer {
       margin-top: 28px;
       font-size: 11px;
@@ -185,6 +234,24 @@
       <div class="feature"><span class="feature-dot"></span>MikroTik AI Configurator</div>
       <div class="feature"><span class="feature-dot"></span>Live device monitoring</div>
       <div class="feature"><span class="feature-dot"></span>Built-in AI assistant</div>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="install-info">
+      <p class="install-title">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline;vertical-align:-2px;margin-right:6px"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+        Installation on macOS
+      </p>
+      <ol class="install-steps">
+        <li>Download and open the <strong>.dmg</strong> file</li>
+        <li>Drag <strong>EchoSHELL</strong> to your Applications folder</li>
+        <li>If macOS blocks the app, open <strong>Terminal</strong> and run:<br/>
+          <code>xattr -cr /Applications/EchoSHELL.app</code>
+        </li>
+        <li>Launch EchoSHELL from Applications</li>
+      </ol>
+      <p class="install-note">The app is not signed with an Apple Developer certificate. Step 3 removes the macOS quarantine flag.</p>
     </div>
 
     <p class="footer">EchoSHELL • Internal use only</p>
