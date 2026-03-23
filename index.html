@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EchoSHELL — Download</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #1e1e2e;
+      color: #cdd6f4;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: #181825;
+      border: 1px solid #313244;
+      border-radius: 16px;
+      padding: 48px 56px;
+      max-width: 480px;
+      width: 90%;
+      text-align: center;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.4);
+    }
+
+    .logo {
+      width: 72px;
+      height: 72px;
+      background: #1e1e2e;
+      border: 1px solid #313244;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+    }
+
+    .logo svg {
+      width: 36px;
+      height: 36px;
+      color: #00d4aa;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: #cdd6f4;
+      margin-bottom: 8px;
+    }
+
+    h1 span { color: #00d4aa; }
+
+    .subtitle {
+      font-size: 14px;
+      color: #6c7086;
+      margin-bottom: 32px;
+      line-height: 1.5;
+    }
+
+    .badges {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      background: #1e1e2e;
+      border: 1px solid #313244;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 11px;
+      color: #6c7086;
+    }
+
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #00d4aa;
+      color: #1e1e2e;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 14px 32px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background 0.15s, transform 0.1s;
+      margin-bottom: 12px;
+      width: 100%;
+      justify-content: center;
+    }
+
+    .download-btn:hover {
+      background: #00bfa0;
+      transform: translateY(-1px);
+    }
+
+    .download-btn svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .version-note {
+      font-size: 12px;
+      color: #45475a;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #313244;
+      margin: 28px 0;
+    }
+
+    .features {
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .feature {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: #a6adc8;
+    }
+
+    .feature-dot {
+      width: 6px;
+      height: 6px;
+      background: #00d4aa;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .footer {
+      margin-top: 28px;
+      font-size: 11px;
+      color: #45475a;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="4 17 10 11 4 5"></polyline>
+        <line x1="12" y1="19" x2="20" y2="19"></line>
+      </svg>
+    </div>
+
+    <h1>Echo<span>SHELL</span></h1>
+    <p class="subtitle">Modern SSH client for macOS.<br>Manage your network devices with ease.</p>
+
+    <div class="badges">
+      <span class="badge">macOS 12+</span>
+      <span class="badge">Apple Silicon & Intel</span>
+      <span class="badge">Free</span>
+    </div>
+
+    <a class="download-btn" href="https://github.com/pavelcechjr/echoschell-download/releases/latest">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+        <polyline points="7 10 12 15 17 10"></polyline>
+        <line x1="12" y1="15" x2="12" y2="3"></line>
+      </svg>
+      Download for macOS
+    </a>
+    <p class="version-note">Latest version • DMG installer</p>
+
+    <hr class="divider" />
+
+    <div class="features">
+      <div class="feature"><span class="feature-dot"></span>SSH connections with password &amp; key auth</div>
+      <div class="feature"><span class="feature-dot"></span>Multiple sessions with tabs &amp; split view</div>
+      <div class="feature"><span class="feature-dot"></span>Quick Commands panel</div>
+      <div class="feature"><span class="feature-dot"></span>MikroTik AI Configurator</div>
+      <div class="feature"><span class="feature-dot"></span>Live device monitoring</div>
+      <div class="feature"><span class="feature-dot"></span>Built-in AI assistant</div>
+    </div>
+
+    <p class="footer">EchoSHELL • Internal use only</p>
+  </div>
+</body>
+</html>
